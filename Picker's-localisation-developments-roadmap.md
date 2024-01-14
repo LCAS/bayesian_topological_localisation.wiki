@@ -6,8 +6,8 @@ January to June 2024
 - [ ] 3. Use dataset to study the noise and what kind of correction can be performed.
 - [ ] 4. Create an interface that allows people to give ground truth input during tracking and set topology constraints (e.g. block a row).
 - [ ] 5. Develop/train a noise correction model (see Noise Correction Inputs).
-- [ ] 5. Testing on dataset and simulation.
-- [ ] 6. Real-world testing.
+- [ ] 6. Testing on dataset and simulation.
+- [ ] 7. Real-world testing.
 
 ## Data Collection
 In the polytunnels and in the vineyard (both have a topological map), take the robot with the RTK device (ground truth) and the trolley device on top and collect as much GPS+RTK data as possible.  
