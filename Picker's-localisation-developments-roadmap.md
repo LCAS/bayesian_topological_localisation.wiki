@@ -12,7 +12,9 @@ January to June 2024
 
 ## Milestone
 
-- Interface to constrain the particles.
+- Noise Correction. Date: TDB 
+- Interface to constrain the particles. Date: TBD
+
 
 ## Data Collection
 In the polytunnels and in the vineyard (both have a topological map), take the robot with the RTK device (ground truth) and the trolley device on top and collect as much GPS+RTK data as possible.  
