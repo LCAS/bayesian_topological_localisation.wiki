@@ -1,13 +1,18 @@
 # Niko's project
 January to June 2024
 ## Steps
-- [ ] 1. Look at the code, re-organise removing magic numbers. Look at the trolley devices, how to use them and what kind of GPS data can we retrieve (e.g. self-assessment of precision).
-- [ ] 2. Collect data with RTK mounted on a robot (see Data Collection below).
-- [ ] 3. Use dataset to study the noise and what kind of correction can be performed.
-- [ ] 4. Create an interface that allows people to give ground truth input during tracking and set topology constraints (e.g. block a row).
+
+- [x] 1. Collect data with RTK mounted on a robot (see Data Collection below).
+- [ ] 2. Use dataset to study the noise and what kind of correction can be performed.
+- [ ] 3. Create an interface that allows people to give ground truth input during tracking and set topology constraints (e.g. block a row).
+- [ ] 4. Look at the code, re-organise removing magic numbers. Look at the trolley devices, how to use them and what kind of GPS data can we retrieve (e.g. self-assessment of precision).
 - [ ] 5. Develop/train a noise correction model (see Noise Correction Inputs).
 - [ ] 6. Testing on dataset and simulation.
 - [ ] 7. Real-world testing.
+
+## Milestone
+
+- Interface to constrain the particles.
 
 ## Data Collection
 In the polytunnels and in the vineyard (both have a topological map), take the robot with the RTK device (ground truth) and the trolley device on top and collect as much GPS+RTK data as possible.  
