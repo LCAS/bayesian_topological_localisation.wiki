@@ -12,8 +12,8 @@ January to June 2024
 
 ## Milestone
 
-- Noise Correction. Date: TDB 
-- Interface to constrain the particles. Date: TBD
+- **Noise Correction**. Date: TDB 
+- **Interface to constrain the particles**. Date: TBD
 
 
 ## Data Collection
